@@ -1510,6 +1510,7 @@ section {
 
 @media (max-width: 480px) {
   html { font-size: 52%; }
+  .home { padding-top: 10rem; gap: 2.5rem; }
   .header { padding: 1.6rem 5%; }
   section { padding: 10rem 5% 4rem; }
   .home-name { font-size: 4rem; }
