@@ -1126,6 +1126,31 @@ section {
   transform-origin: center center;
 }
 
+/* Static card shot, used where a video embed was removed */
+.video-container .still-shot {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transform: scale(1.04);
+  transform-origin: center center;
+}
+
+/* Grouped header tags (client work vs personal project) */
+.case-tag-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.case-tag-personal {
+  color: var(--text-secondary);
+  background: rgba(184, 204, 245, 0.08);
+  border-color: rgba(184, 204, 245, 0.28);
+}
+
 /* ═══════════════════════════════════════════
    Contact Section — Editorial Split Card
    ═══════════════════════════════════════════ */
