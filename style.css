@@ -454,7 +454,7 @@ section {
 /* Stat & Quality Badges */
 .quality-badges {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 1.4rem;
   margin-bottom: 3.8rem;
   padding: 1.8rem 2.2rem;
@@ -1489,7 +1489,7 @@ section {
     gap: 5rem;
   }
   .home-content { max-width: 100%; }
-  .quality-badges { grid-template-columns: repeat(3, 1fr); gap: 1rem; max-width: 480px; margin: 0 auto 3rem; }
+  .quality-badges { grid-template-columns: repeat(2, 1fr); gap: 1rem; max-width: 480px; margin: 0 auto 3rem; }
   .hero-cta-group { justify-content: center; }
   .social-pills { margin-left: 0; }
   .home-visual { order: -1; margin-bottom: 2rem; }
