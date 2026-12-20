@@ -221,7 +221,7 @@ body {
 }
 
 .logo-name {
-  font-size: 2.20rem;
+  font-size: 2rem;
   font-weight: 800;
   color: var(--text-primary);
   letter-spacing: -0.03em;
@@ -238,7 +238,7 @@ body {
 }
 
 .navbar a {
-  font-size: 1.67rem;
+  font-size: 1.45rem;
   color: var(--text-secondary);
   font-weight: 500;
   transition: all var(--ease-fast);
@@ -276,7 +276,7 @@ body {
   background: var(--accent-lime);
   border-radius: var(--radius-full);
   color: #010E40 !important;
-  font-size: 1.55rem !important;
+  font-size: 1.35rem !important;
   font-weight: 700 !important;
   transition: all var(--ease-fast);
   box-shadow: 0 4px 18px var(--accent-lime-glow);
@@ -324,7 +324,7 @@ section {
   border: 1px solid var(--border-medium);
   border-radius: var(--radius-full);
   color: var(--accent-lime);
-  font-size: 1.44rem;
+  font-size: 1.25rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -333,7 +333,7 @@ section {
 }
 
 .section-title {
-  font-size: 4.84rem;
+  font-size: 4.4rem;
   font-weight: 800;
   letter-spacing: -0.03em;
   line-height: 1.2;
@@ -342,7 +342,7 @@ section {
 }
 
 .section-subtitle {
-  font-size: 1.95rem;
+  font-size: 1.7rem;
   color: var(--text-secondary);
   line-height: 1.65;
   font-weight: 400;
@@ -406,7 +406,7 @@ section {
 }
 
 .status-text {
-  font-size: 1.49rem;
+  font-size: 1.3rem;
   font-weight: 600;
   color: var(--accent-lime);
   letter-spacing: 0.02em;
@@ -414,14 +414,14 @@ section {
 
 /* Hero Titles */
 .home-intro {
-  font-size: 2.42rem;
+  font-size: 2.2rem;
   font-weight: 500;
   color: var(--text-secondary);
   margin-bottom: 0.6rem;
 }
 
 .home-name {
-  font-size: 7.48rem;
+  font-size: 6.8rem;
   font-weight: 800;
   line-height: 1.05;
   letter-spacing: -0.04em;
@@ -430,7 +430,7 @@ section {
 }
 
 .home-statement {
-  font-size: 3.52rem;
+  font-size: 3.2rem;
   font-weight: 700;
   color: var(--text-primary);
   line-height: 1.25;
@@ -439,7 +439,7 @@ section {
 }
 
 .home-bio {
-  font-size: 2.01rem;
+  font-size: 1.75rem;
   color: var(--text-secondary);
   line-height: 1.75;
   margin-bottom: 3.4rem;
@@ -470,7 +470,7 @@ section {
 }
 
 .badge-num {
-  font-size: 3.08rem;
+  font-size: 2.8rem;
   font-weight: 800;
   color: var(--text-primary);
   letter-spacing: -0.03em;
@@ -482,7 +482,7 @@ section {
 }
 
 .badge-desc {
-  font-size: 1.38rem;
+  font-size: 1.2rem;
   color: var(--text-muted);
   font-weight: 500;
   margin-top: 0.2rem;
@@ -504,7 +504,7 @@ section {
   background: var(--accent-lime);
   border-radius: var(--radius-full);
   color: #010E40;
-  font-size: 1.78rem;
+  font-size: 1.55rem;
   font-weight: 700;
   letter-spacing: -0.01em;
   box-shadow: 0 8px 25px var(--accent-lime-glow);
@@ -526,7 +526,7 @@ section {
   border: 1px solid var(--border-medium);
   border-radius: var(--radius-full);
   color: #FFFFFF;
-  font-size: 1.78rem;
+  font-size: 1.55rem;
   font-weight: 600;
   backdrop-filter: blur(12px);
   transition: all 0.25s var(--ease-smooth);
@@ -696,14 +696,14 @@ section {
 .bento-icon.emerald { color: var(--accent-emerald); }
 
 .bento-h3 {
-  font-size: 2.31rem;
+  font-size: 2.1rem;
   font-weight: 700;
   color: #FFFFFF;
   letter-spacing: -0.01em;
 }
 
 .bento-sublabel {
-  font-size: 1.38rem;
+  font-size: 1.2rem;
   color: var(--text-muted);
   font-family: var(--font-mono);
   text-transform: uppercase;
@@ -717,7 +717,7 @@ section {
 }
 
 .cluster-title {
-  font-size: 1.44rem;
+  font-size: 1.25rem;
   color: var(--text-muted);
   font-weight: 600;
   text-transform: uppercase;
@@ -739,7 +739,7 @@ section {
   background: rgba(255, 255, 255, 0.03);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
-  font-size: 1.55rem;
+  font-size: 1.35rem;
   color: var(--text-primary);
   font-weight: 500;
   transition: all var(--ease-fast);
@@ -788,18 +788,18 @@ section {
 }
 
 .edu-degree {
-  font-size: 1.90rem;
+  font-size: 1.65rem;
   font-weight: 700;
   color: #FFFFFF;
 }
 
 .edu-uni {
-  font-size: 1.61rem;
+  font-size: 1.4rem;
   color: var(--text-secondary);
 }
 
 .edu-detail {
-  font-size: 1.44rem;
+  font-size: 1.25rem;
   color: var(--text-muted);
   margin-top: 0.2rem;
 }
@@ -832,7 +832,7 @@ section {
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-full);
   color: var(--text-secondary);
-  font-size: 1.61rem;
+  font-size: 1.4rem;
   font-weight: 600;
   cursor: pointer;
   transition: all var(--ease-fast);
@@ -842,7 +842,7 @@ section {
 }
 
 .pill-tab span.count {
-  font-size: 1.38rem;
+  font-size: 1.2rem;
   font-family: var(--font-mono);
   color: #B8CCF5;
   background: rgba(0, 210, 255, 0.12);
@@ -891,12 +891,12 @@ section {
 }
 
 .company-title-pill strong {
-  font-size: 1.78rem;
+  font-size: 1.55rem;
   color: #FFFFFF;
 }
 
 .company-title-pill span.date {
-  font-size: 1.49rem;
+  font-size: 1.3rem;
   color: var(--text-muted);
   font-family: var(--font-mono);
 }
@@ -944,7 +944,7 @@ section {
 }
 
 .case-tag {
-  font-size: 1.32rem;
+  font-size: 1.15rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -965,7 +965,7 @@ section {
   border: 1px solid var(--border-medium);
   border-radius: var(--radius-full);
   color: #FFFFFF;
-  font-size: 1.44rem;
+  font-size: 1.25rem;
   font-weight: 600;
   transition: all var(--ease-fast);
 }
@@ -978,7 +978,7 @@ section {
 }
 
 .case-title {
-  font-size: 2.75rem;
+  font-size: 2.5rem;
   font-weight: 800;
   color: #FFFFFF;
   letter-spacing: -0.02em;
@@ -987,7 +987,7 @@ section {
 }
 
 .case-desc {
-  font-size: 1.67rem;
+  font-size: 1.45rem;
   color: var(--text-secondary);
   line-height: 1.6;
   margin-bottom: 1.4rem;
@@ -1002,7 +1002,7 @@ section {
 }
 
 .spec-chip {
-  font-size: 1.32rem;
+  font-size: 1.15rem;
   font-weight: 500;
   color: #D6E4FF;
   background: rgba(0, 210, 255, 0.08);
@@ -1026,7 +1026,7 @@ section {
   display: flex;
   align-items: flex-start;
   gap: 1rem;
-  font-size: 1.49rem;
+  font-size: 1.3rem;
   color: var(--text-secondary);
   line-height: 1.55;
   background: rgba(0, 210, 255, 0.06);
@@ -1181,7 +1181,7 @@ section {
 }
 
 .contact-side-info h3 {
-  font-size: 3.30rem;
+  font-size: 3rem;
   font-weight: 800;
   color: #FFFFFF;
   line-height: 1.2;
@@ -1190,7 +1190,7 @@ section {
 }
 
 .contact-side-info p {
-  font-size: 1.78rem;
+  font-size: 1.55rem;
   color: var(--text-secondary);
   line-height: 1.65;
   margin-bottom: 3.2rem;
@@ -1240,7 +1240,7 @@ section {
 }
 
 .touch-label {
-  font-size: 1.32rem;
+  font-size: 1.15rem;
   color: var(--text-muted);
   text-transform: uppercase;
   font-weight: 600;
@@ -1248,13 +1248,13 @@ section {
 }
 
 .touch-val {
-  font-size: 1.67rem;
+  font-size: 1.45rem;
   font-weight: 600;
   color: #FFFFFF;
 }
 
 .copy-pill-badge {
-  font-size: 1.38rem;
+  font-size: 1.2rem;
   color: var(--accent-lime);
   background: rgba(0, 210, 255, 0.14);
   padding: 0.4rem 1rem;
@@ -1269,7 +1269,7 @@ section {
   display: flex;
   align-items: center;
   gap: 0.8rem;
-  font-size: 1.55rem;
+  font-size: 1.35rem;
   color: var(--text-muted);
 }
 
@@ -1304,7 +1304,7 @@ section {
 }
 
 .form-label {
-  font-size: 1.49rem;
+  font-size: 1.3rem;
   font-weight: 600;
   color: #E2E8F0;
 }
@@ -1313,7 +1313,7 @@ section {
 .form-textarea {
   width: 100%;
   padding: 1.4rem 1.8rem;
-  font-size: 1.67rem;
+  font-size: 1.45rem;
   color: #FFFFFF;
   background: rgba(2, 18, 74, 0.85);
   border: 1px solid rgba(0, 210, 255, 0.22);
@@ -1367,7 +1367,7 @@ section {
 }
 
 .file-caption {
-  font-size: 1.55rem;
+  font-size: 1.35rem;
   color: var(--text-secondary);
 }
 
@@ -1377,7 +1377,7 @@ section {
   background: var(--accent-lime);
   border-radius: var(--radius-full);
   color: #010E40;
-  font-size: 1.84rem;
+  font-size: 1.6rem;
   font-weight: 700;
   cursor: pointer;
   display: inline-flex;
@@ -1414,7 +1414,7 @@ section {
 }
 
 .footer-copy p {
-  font-size: 1.61rem;
+  font-size: 1.4rem;
   color: #A5BAEA;
 }
 
@@ -1453,7 +1453,7 @@ section {
   color: #FFFFFF;
   padding: 1.2rem 2.2rem;
   border-radius: var(--radius-full);
-  font-size: 1.61rem;
+  font-size: 1.4rem;
   font-weight: 600;
   box-shadow: 0 12px 35px rgba(0, 6, 32, 0.7), 0 0 20px var(--accent-lime-glow);
   display: flex;
@@ -1519,12 +1519,12 @@ section {
     box-shadow: 0 20px 40px rgba(0, 6, 32, 0.85);
   }
   .navbar.active { display: flex; }
-  .navbar a { font-size: 2.07rem; width: 100%; }
+  .navbar a { font-size: 1.8rem; width: 100%; }
   .nav-cta-btn { width: 100%; justify-content: center; margin-right: 0; }
   
-  .home-name { font-size: 5.28rem; }
-  .home-statement { font-size: 2.86rem; }
-  .section-title { font-size: 3.74rem; }
+  .home-name { font-size: 4.8rem; }
+  .home-statement { font-size: 2.6rem; }
+  .section-title { font-size: 3.4rem; }
   
   .form-row-2 { grid-template-columns: 1fr; }
   .contact-side-form { padding: 3rem 2rem; }
@@ -1537,7 +1537,7 @@ section {
   .home { padding-top: 10rem; gap: 2.5rem; }
   .header { padding: 1.6rem 5%; }
   section { padding: 10rem 5% 4rem; }
-  .home-name { font-size: 4.40rem; }
+  .home-name { font-size: 4rem; }
   .editorial-card-container { max-width: 290px; }
   .portrait-editorial-frame { width: 270px; height: 270px; }
   .hero-cta-group { flex-direction: column; width: 100%; }
@@ -1565,19 +1565,19 @@ section {
 }
 
 .contact-direct-title {
-  font-size: 2.64rem;
+  font-size: 2.4rem;
   font-weight: 700;
   color: var(--text-primary);
 }
 
 .contact-direct-note {
-  font-size: 1.72rem;
+  font-size: 1.5rem;
   line-height: 1.75;
   color: var(--text-secondary);
 }
 
 .contact-direct-small {
-  font-size: 1.55rem;
+  font-size: 1.35rem;
   color: var(--text-muted);
 }
 
