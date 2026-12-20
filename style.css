@@ -956,6 +956,10 @@ section {
   font-family: var(--font-mono);
 }
 
+.case-tag-tight {
+  font-size: 1.15rem;
+}
+
 .store-badge {
   display: inline-flex;
   align-items: center;
