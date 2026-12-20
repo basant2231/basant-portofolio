@@ -268,7 +268,7 @@ body {
   width: 100%;
 }
 
-.nav-cta-btn {
+.navbar a.nav-cta-btn {
   display: inline-flex;
   align-items: center;
   gap: 0.8rem;
